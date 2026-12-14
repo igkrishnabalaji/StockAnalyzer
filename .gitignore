@@ -1,0 +1,9 @@
+node_modules/
+.runtime/
+.next/
+data/
+.env*
+*.tsbuildinfo
+*.log
+next-env.d.ts
+.review/
